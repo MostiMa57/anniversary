@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lima Tahun Bersamamu</title>
+<meta name="description" content="Perayaan anniversary kelima kami.">
+<meta name="theme-color" content="#1f0f1c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<button class="gate" id="gate" type="button">
+  <span class="gate-small">For You 3000 Years From Now</span>
+  <span class="gate-names" id="gate-names"></span>
+  <span class="gate-cta">Click me come on</span>
+</button>
+
+<audio id="bgm" loop preload="metadata"><source src="musik/lagu.mp3" type="audio/mpeg"></audio>
+<button class="music" id="music" type="button" aria-label="Putar atau jeda musik" aria-pressed="false" hidden>
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M9 17V5l10-2v12"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg>
+</button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto layar penuh" hidden>
+  <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Tutup">&times;</button>
+  <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Foto sebelumnya">&#8249;</button>
+  <figure>
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Foto berikutnya">&#8250;</button>
+</div>
+
+<header class="hero" id="hero">
+  <div class="layer glow" data-speed="0.15"></div>
+  <div class="big5" data-speed="0.3" aria-hidden="true">5</div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <div class="hero-text" data-speed="0.12">
+    <p class="small">HAPPY 5TH ANNIVERSARY</p>
+    <h1 class="names"><span id="n1">Dia</span> <i>&amp;</i> <span id="n2">Aku</span></h1>
+    <p class="count" id="count" aria-live="off"></p>
+  </div>
+  <a class="scroll" href="#cerita" aria-label="Gulir ke cerita kami"><span></span></a>
+</header>
+
+<section class="intro" id="cerita">
+  <p class="reveal" id="intro-text"></p>
+</section>
+
+<main class="timeline" id="timeline" aria-label="Kenangan kami"></main>
+
+<section class="video-sec" id="video">
+  <h2 class="reveal">Dan untuk hari ini</h2>
+  <div class="frame reveal">
+    <video id="vid" controls playsinline preload="metadata" poster="foto/poster.jpg">
+      <source src="video/Video5.mp4" type="video/mp4">
+      Browser kamu tidak mendukung video.
+    </video>
+    <p class="vid-note" id="vid-note" hidden>Video belum ditambahkan. Taruh file di <code>video/anniversary.mp4</code>.</p>
+  </div>
+</section>
+
+<footer class="foot">
+  <p class="script" id="foot-text"></p>
+  <p class="tiny">Made with love and determination. For you 3000 years from now</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
